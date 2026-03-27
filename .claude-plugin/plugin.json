@@ -1,0 +1,21 @@
+{
+  "name": "yt-learner",
+  "version": "1.0.0",
+  "description": "Turn any YouTube video into structured knowledge notes with timestamps, topic segmentation, and Claude memory integration. Extracts transcripts, refines content into study-grade Obsidian notes, and learns key insights for future conversations.",
+  "author": {
+    "name": "Andre",
+    "url": "https://github.com/Silence-view"
+  },
+  "repository": "https://github.com/Silence-view/yt-learner",
+  "license": "MIT",
+  "keywords": [
+    "youtube",
+    "transcript",
+    "learning",
+    "obsidian",
+    "knowledge-management",
+    "video-notes",
+    "study-notes",
+    "pkm"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "name": "yt-learner",
+  "owner": {
+    "name": "Andre",
+    "url": "https://github.com/Silence-view"
+  },
+  "plugins": [
+    {
+      "name": "yt-learner",
+      "source": "./",
+      "description": "YouTube → structured knowledge notes with timestamps, topic segmentation, and Claude memory integration",
+      "version": "1.0.0"
+    }
+  ]
+}
